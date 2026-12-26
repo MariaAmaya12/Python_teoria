@@ -2,7 +2,7 @@
   "risk_free_rate_pct": 3.0,
   "inflation_yoy": 0.42534774508134054,
   "cop_per_usd": 4053.13583333333,
-  "usdcop_market": 3426.85009765625,
+  "usdcop_market": 3381.760009765625,
   "source": "github_actions_cache",
-  "last_updated": "2026-12-26T01:31:01.614061+00:00"
+  "last_updated": "2026-12-26T17:55:33.144925+00:00"
 }
